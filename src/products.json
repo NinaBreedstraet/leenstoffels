@@ -1,0 +1,284 @@
+{
+  "products": [
+    {
+      "id": "prod_001",
+      "name": "Klassiek Linnen Overhemd",
+      "description": "Een tijdloos overhemd van 100% Belgisch linnen. Luchtig en comfortabel, perfect voor warme zomerdagen. Verkrijgbaar in meerdere kleuren.",
+      "price": 89.95,
+      "currency": "EUR",
+      "category": "Rok",
+      "images": [
+        {
+          "url": "/images/1.png",
+          "alt": "Wit linnen overhemd voorkant",
+          "isPrimary": true
+        },
+        {
+          "url": "/images/2.png",
+          "alt": "Wit linnen overhemd achterkant",
+          "isPrimary": false
+        }
+      ],
+      "dimensions": {
+        "weight_kg": 0.3,
+        "length_cm": 75,
+        "width_cm": 55,
+        "height_cm": 2
+      },
+      "tags": ["linnen"]
+    },
+    {
+      "id": "prod_002",
+      "name": "Houten Salontafel",
+      "description": "Handgemaakte salontafel in massief eikenhout. Strak en modern design met een subtiele houtnerf. Duurzaam afgewerkt met een matte lak.",
+      "price": 349.0,
+      "currency": "EUR",
+      "category": "Top",
+      "images": [
+        {
+          "url": "/images/3.png",
+          "alt": "Eiken salontafel vooraanzicht",
+          "isPrimary": true
+        },
+        {
+          "url": "/images/4.png",
+          "alt": "Eiken salontafel zijaanzicht",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/5.png",
+          "alt": "Detail houtnerf",
+          "isPrimary": false
+        }
+      ],
+      "dimensions": {
+        "weight_kg": 18.5,
+        "length_cm": 120,
+        "width_cm": 60,
+        "height_cm": 40
+      },
+      "tags": ["katoen"]
+    },
+    {
+      "id": "prod_003",
+      "name": "Leren Handtas",
+      "description": "Elegante handtas van volnerf rundleer. Afgewerkt met goudkleurige hardware. Inclusief verstelbare schouderriem en twee binnenvakken met rits.",
+      "price": 189.0,
+      "currency": "EUR",
+      "category": "Accessoires",
+      "images": [
+        {
+          "url": "/images/6.png",
+          "alt": "Zwarte leren handtas",
+          "isPrimary": true
+        },
+        {
+          "url": "/images/7.png",
+          "alt": "Cognac leren handtas",
+          "isPrimary": false
+        }
+      ],
+      "dimensions": {
+        "weight_kg": 0.6,
+        "length_cm": 35,
+        "width_cm": 12,
+        "height_cm": 28
+      },
+      "tags": ["leer"]
+    },
+    {
+      "id": "prod_004",
+      "name": "Keramische Vaas",
+      "description": "Met de hand gedraaide vaas van wit steengoed. Voorzien van een uniek glazuurpatroon in aardetinten. Elk stuk is uniek door het handmatige productieproces.",
+      "price": 54.5,
+      "currency": "EUR",
+      "category": "Broek",
+      "images": [
+        {
+          "url": "/images/8.png",
+          "alt": "Kleine keramische vaas",
+          "isPrimary": true
+        },
+        {
+          "url": "/images/9.png",
+          "alt": "Grote keramische vaas",
+          "isPrimary": false
+        }
+      ],
+      "dimensions": {
+        "weight_kg": 0.8,
+        "length_cm": 14,
+        "width_cm": 14,
+        "height_cm": 30
+      },
+      "tags": ["Polyester"]
+    },
+    {
+      "id": "prod_005",
+      "name": "Wollen Plaid",
+      "description": "Extra zachte plaid van 80% merinowol en 20% kasjmier. Ideaal voor koude avonden op de bank. Geleverd in een herbruikbare geschenkdoos.",
+      "price": 129.0,
+      "currency": "EUR",
+      "category": "Deken",
+      "images": [
+        {
+          "url": "/images/10.png",
+          "alt": "Grijze wollen plaid op bank",
+          "isPrimary": true
+        },
+        {
+          "url": "/images/11.png",
+          "alt": "Detail textuur wollen plaid",
+          "isPrimary": false
+        }
+      ],
+      "dimensions": {
+        "weight_kg": 0.9,
+        "length_cm": 170,
+        "width_cm": 130,
+        "height_cm": 5
+      },
+      "tags": ["kasjmier"]
+    },
+    {
+      "id": "prod_001",
+      "name": "Klassiek Linnen Overhemd",
+      "description": "Een tijdloos overhemd van 100% Belgisch linnen. Luchtig en comfortabel, perfect voor warme zomerdagen. Verkrijgbaar in meerdere kleuren.",
+      "price": 89.95,
+      "currency": "EUR",
+      "category": "Rok",
+      "images": [
+        {
+          "url": "/images/1.png",
+          "alt": "Wit linnen overhemd voorkant",
+          "isPrimary": true
+        },
+        {
+          "url": "/images/2.png",
+          "alt": "Wit linnen overhemd achterkant",
+          "isPrimary": false
+        }
+      ],
+      "dimensions": {
+        "weight_kg": 0.3,
+        "length_cm": 75,
+        "width_cm": 55,
+        "height_cm": 2
+      },
+      "tags": ["linnen"]
+    },
+    {
+      "id": "prod_002",
+      "name": "Houten Salontafel",
+      "description": "Handgemaakte salontafel in massief eikenhout. Strak en modern design met een subtiele houtnerf. Duurzaam afgewerkt met een matte lak.",
+      "price": 349.0,
+      "currency": "EUR",
+      "category": "Top",
+      "images": [
+        {
+          "url": "/images/3.png",
+          "alt": "Eiken salontafel vooraanzicht",
+          "isPrimary": true
+        },
+        {
+          "url": "/images/4.png",
+          "alt": "Eiken salontafel zijaanzicht",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/5.png",
+          "alt": "Detail houtnerf",
+          "isPrimary": false
+        }
+      ],
+      "dimensions": {
+        "weight_kg": 18.5,
+        "length_cm": 120,
+        "width_cm": 60,
+        "height_cm": 40
+      },
+      "tags": ["katoen"]
+    },
+    {
+      "id": "prod_003",
+      "name": "Leren Handtas",
+      "description": "Elegante handtas van volnerf rundleer. Afgewerkt met goudkleurige hardware. Inclusief verstelbare schouderriem en twee binnenvakken met rits.",
+      "price": 189.0,
+      "currency": "EUR",
+      "category": "Accessoires",
+      "images": [
+        {
+          "url": "/images/6.png",
+          "alt": "Zwarte leren handtas",
+          "isPrimary": true
+        },
+        {
+          "url": "/images/7.png",
+          "alt": "Cognac leren handtas",
+          "isPrimary": false
+        }
+      ],
+      "dimensions": {
+        "weight_kg": 0.6,
+        "length_cm": 35,
+        "width_cm": 12,
+        "height_cm": 28
+      },
+      "tags": ["leer"]
+    },
+    {
+      "id": "prod_004",
+      "name": "Keramische Vaas",
+      "description": "Met de hand gedraaide vaas van wit steengoed. Voorzien van een uniek glazuurpatroon in aardetinten. Elk stuk is uniek door het handmatige productieproces.",
+      "price": 54.5,
+      "currency": "EUR",
+      "category": "Broek",
+      "images": [
+        {
+          "url": "/images/8.png",
+          "alt": "Kleine keramische vaas",
+          "isPrimary": true
+        },
+        {
+          "url": "/images/9.png",
+          "alt": "Grote keramische vaas",
+          "isPrimary": false
+        }
+      ],
+      "dimensions": {
+        "weight_kg": 0.8,
+        "length_cm": 14,
+        "width_cm": 14,
+        "height_cm": 30
+      },
+      "tags": ["Polyester"]
+    },
+    {
+      "id": "prod_005",
+      "name": "Wollen Plaid",
+      "description": "Extra zachte plaid van 80% merinowol en 20% kasjmier. Ideaal voor koude avonden op de bank. Geleverd in een herbruikbare geschenkdoos.",
+      "price": 129.0,
+      "currency": "EUR",
+      "category": "Deken",
+      "images": [
+        {
+          "url": "/images/10.png",
+          "alt": "Grijze wollen plaid op bank",
+          "isPrimary": true
+        },
+        {
+          "url": "/images/11.png",
+          "alt": "Detail textuur wollen plaid",
+          "isPrimary": false
+        }
+      ],
+      "dimensions": {
+        "weight_kg": 0.9,
+        "length_cm": 170,
+        "width_cm": 130,
+        "height_cm": 5
+      },
+      "tags": ["kasjmier"]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+@font-face {
+  font-family: "STIX";
+  src: url("/fonts/GoudyStd-Italic.otf");
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 15%;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1002;
+}
+
+.hamburgerButton {
+  position: absolute;
+  left: 1rem;
+  background: none;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: url("/images/MuisClick.png"), pointer;
+}
+
+.hamburgerIcon {
+  width: 40px;
+  height: 40px;
+}
+
+.logo {
+  height: 120px;
+  width: auto;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: fit-content;
+  height: 100vh;
+  background-color: #ffffff;
+  z-index: 1001;
+  display: flex;
+  flex-direction: column;
+  padding: 10rem 4rem 4rem;
+  gap: 2rem;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  margin-top: 70px;
+}
+
+.nav.open {
+  transform: translateX(0);
+}
+
+.closeButton {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  background: none;
+  border: none;
+  cursor: url("/images/MuisClick.png"), pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.closeIcon {
+  width: 40px;
+  height: 40px;
+}
+
+.menuItem {
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+  font-family: "STIX", sans-serif;
+}
+
+.menuItem:hover {
+  color: #000000;
+}
+
+.footer {
+  width: 100%;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  border-top: 1px solid #e0e0e0;
+  font-family: "STIX", sans-serif;
+}
+
+.footerLogo {
+  height: 80px;
+  width: auto;
+  margin-bottom: 0.5rem;
+}
+
+.footerText {
+  color: #666666;
+  font-size: 0.9rem;
+  margin: 0;
+}

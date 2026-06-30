@@ -1,0 +1,114 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "title": "Project 1",
+      "description": "Korte beschrijving van project 1.",
+      "longDescription": "Langere beschrijving met meer detail over het project, het proces, de technieken gebruikt, etc.",
+      "images": ["/images/1.png"],
+      "tags": ["branding", "print"],
+      "year": "2024",
+      "what": "Studio Stoffels"
+    },
+    {
+      "id": "2",
+      "title": "Project 1",
+      "description": "Korte beschrijving van project 1.",
+      "longDescription": "Langere beschrijving met meer detail over het project, het proces, de technieken gebruikt, etc.",
+      "images": ["/images/2.png"],
+      "tags": ["branding", "print"],
+      "year": "2024",
+      "what": "Textile Design"
+    },
+    {
+      "id": "3",
+      "title": "Project 2",
+      "description": "Korte beschrijving van project 2.",
+      "longDescription": "Langere beschrijving hier.",
+      "images": ["/images/3.png"],
+      "tags": ["web", "design"],
+      "year": "2023",
+      "what": "Projecten - Studio Stoffels"
+    },
+    {
+      "id": "4",
+      "title": "Project 1",
+      "description": "Korte beschrijving van project 1.",
+      "longDescription": "Langere beschrijving met meer detail over het project, het proces, de technieken gebruikt, etc.",
+      "images": ["/images/4.png"],
+      "tags": ["branding", "print"],
+      "year": "2024",
+      "what": "Studio Stoffels"
+    },
+    {
+      "id": "5",
+      "title": "Project 2",
+      "description": "Korte beschrijving van project 2.",
+      "longDescription": "Langere beschrijving hier.",
+      "images": ["/images/5.png"],
+      "tags": ["web", "design"],
+      "year": "2023",
+      "what": "Projecten - Studio Stoffels"
+    },
+    {
+      "id": "6",
+      "title": "Project 1",
+      "description": "Korte beschrijving van project 1.",
+      "longDescription": "Langere beschrijving met meer detail over het project, het proces, de technieken gebruikt, etc.",
+      "images": ["/images/6.png"],
+      "tags": ["branding", "print"],
+      "year": "2024",
+      "what": "Textile Design"
+    },
+    {
+      "id": "7",
+      "title": "Project 2",
+      "description": "Korte beschrijving van project 2.",
+      "longDescription": "Langere beschrijving hier.",
+      "images": ["/images/7.png"],
+      "tags": ["web", "design"],
+      "year": "2023",
+      "what": "Studio Stoffels"
+    },
+    {
+      "id": "8",
+      "title": "Project 1",
+      "description": "Korte beschrijving van project 1.",
+      "longDescription": "Langere beschrijving met meer detail over het project, het proces, de technieken gebruikt, etc.",
+      "images": ["/images/8.png"],
+      "tags": ["branding", "print"],
+      "year": "2024",
+      "what": "Textile Design"
+    },
+    {
+      "id": "9",
+      "title": "Project 2",
+      "description": "Korte beschrijving van project 2.",
+      "longDescription": "Langere beschrijving hier.",
+      "images": ["/images/9.png"],
+      "tags": ["web", "design"],
+      "year": "2023",
+      "what": "Studio Stoffels"
+    },
+    {
+      "id": "10",
+      "title": "Project 1",
+      "description": "Korte beschrijving van project 1.",
+      "longDescription": "Langere beschrijving met meer detail over het project, het proces, de technieken gebruikt, etc.",
+      "images": ["/images/10.png"],
+      "tags": ["branding", "print"],
+      "year": "2024",
+      "what": "Studio Stoffels"
+    },
+    {
+      "id": "11",
+      "title": "Project 2",
+      "description": "Korte beschrijving van project 2.",
+      "longDescription": "Langere beschrijving hier.",
+      "images": ["/images/11.png"],
+      "tags": ["web", "design"],
+      "year": "2023",
+      "what": "Projecten - Studio Stoffels"
+    }
+  ]
+}
